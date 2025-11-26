@@ -1,4 +1,4 @@
-## Hi there 👋
+### Bienvenido a mi humilde página de GitHub para mis proyectos personales y prácticas con nuevas tecnologias y lenguajes. 👋
 
 <!--
 **RodrigodeNovoa/RodrigodeNovoa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
